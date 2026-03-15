@@ -1,0 +1,74 @@
+body{
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+.container{
+    padding: 50px 30px;
+    background-color: black;
+    box-shadow: 0px 4px 10px #fff;
+    max-width: 400px;
+    width: 90%;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2) ;
+}
+h1{
+    font-size: 28px;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    color: red;
+    padding-bottom: 10px;
+}
+#moviename{
+    background-color: white;
+    border-radius: 10px;
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 20px;
+    
+}
+#fetchbtn{
+    background-color: rgb(223, 5, 5);
+    border: none;
+    width: 50%;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 20px;
+    
+}
+h5{
+    color: gray;
+    font-size: 20px;
+    margin: 20px;
+}
+#poster{
+    margin-top: 20px;
+    width: 200px;
+    border-radius: 8px;
+    display: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+.info{
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: left;
+    line-height: 1.4;
+    color: aliceblue;
+}
+
+.error{
+    margin-top: 12px;
+    color: #ff6b6b;
+    font-size: 14px;
+}
+
+#hint{
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
